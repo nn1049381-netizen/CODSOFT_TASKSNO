@@ -16,3 +16,23 @@ Python 3.15.2
 
 ### Developed By
 Nandhakumar
+
+
+## Task 2 – Calculator
+
+**Developed by:** Nandakumar
+
+**Description:**
+A simple calculator program developed using Python.
+
+**Operations:**
+- Addition
+- Subtraction
+- Multiplication
+- Division
+
+**File Name:** CALCULATOR.py
+
+**Language:** Python
+
+**Output:** Successfully calculated and displayed the results.
