@@ -40,6 +40,9 @@ A simple calculator program developed using Python.
 ## Task 3 – Password Generator
 
 **Description:** Generates a random password
+
 **Language Used:** Python
+
 **File Name:** PASSWORD_GENERATOR.py
+
 **Output:** Generated Password
