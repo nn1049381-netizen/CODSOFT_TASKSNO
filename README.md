@@ -41,6 +41,37 @@ A simple calculator program developed using Python.
 
 **Description:** Generates a random password
 
+
+# Cyber Security Internship – CodSoft
+
+## Task 1: Network Packet Analyzer
+
+This project is developed as part of the Cyber Security Internship at CodSoft.
+
+### Description
+A Python-based network packet analyzer designed for educational purposes to capture and analyze network packet information.
+
+### Features
+- Packet capture
+- Source IP address identification
+- Destination IP address identification
+- Protocol identification
+- Packet size analysis
+
+### Files
+- `network_analyzer.py`
+- `test_packet.py`
+
+### Language Used
+Python
+
+### Libraries Used
+- Socket
+- Struct
+
+### Developed By
+Nandhakumar N
+
 **Language Used:** Python
 
 **File Name:** PASSWORD_GENERATOR.py
