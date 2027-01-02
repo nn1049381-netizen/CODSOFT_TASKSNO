@@ -72,8 +72,27 @@ Python
 ### Developed By
 Nandhakumar N
 
-**Language Used:** Python
+## Task 3: Secure Code Assessment
 
-**File Name:** PASSWORD_GENERATOR.py
+### Description
+A Python-based secure login system with password validation.
+
+### Features
+- Student login
+- Username and password verification
+- Secure authentication
+
+### Files
+- student_login.py
+- Task3_Coding.png.png
+- Task3_Login_Output.png.png
+
+### Language Used
+Python
+
+### Developed By
+Nandhakumar N
+
+
 
 **Output:** Generated Password
